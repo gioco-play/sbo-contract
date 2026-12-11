@@ -62,5 +62,12 @@ interface SBOServiceInterface {
      * @return mixed
      */
     function accountToOperator(string $op_code, array $vendor, string $vendor_account);
-}
 
+    /**
+     * 建立代理（後台小工具 api_url: createAgent）
+     *
+     * @param array $params operator_code
+     * @return mixed
+     */
+    function createAgent(array $params);
+}
