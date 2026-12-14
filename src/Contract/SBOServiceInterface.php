@@ -78,4 +78,20 @@ interface SBOServiceInterface {
      * @return mixed
      */
     function resendOrder(array $params);
+
+    /**
+     * 登出會員（後台小工具 api_url: logout）
+     *
+     * @param array $params operator_code, player_name
+     * @return mixed
+     */
+    function logout(array $params);
+
+    /**
+     * 依修改時間補單（後台小工具 api_url: getSettlementByDate）
+     *
+     * @param array $params start_time, end_time
+     * @return mixed
+     */
+    function getSettlementByDate(array $params);
 }
