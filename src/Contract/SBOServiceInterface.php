@@ -70,4 +70,12 @@ interface SBOServiceInterface {
      * @return mixed
      */
     function createAgent(array $params);
+
+    /**
+     * 重送注單（後台小工具 api_url: resendOrder）
+     *
+     * @param array $params operator_code, txn_id（多筆以逗號分隔）
+     * @return mixed
+     */
+    function resendOrder(array $params);
 }
